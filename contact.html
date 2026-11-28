@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.contact.title">Contact & consultation — SOMIMAM</title>
+  <meta name="description" data-i18n-content="meta.contact.desc" content="Contactez SOMIMAM : téléphone, e-mail et formulaire de demande de devis ou de consultation avec envoi du cahier des charges.">
+  <meta name="theme-color" content="#15110e">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+</head>
+<body data-page="contact">
+<a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+<header id="site-header"></header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="media" data-src="images/contact-banniere.jpg" data-label="Bannière : chantier / bureau"></div>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav.contact">Contact</span></nav>
+      <p class="eyebrow" data-i18n="ct.hero.eyebrow">Contact</p>
+      <h1 data-i18n="ct.hero.title">Parlons de votre chantier</h1>
+      <p class="lead" data-i18n="ct.hero.lead">Demande de devis, consultation, cahier des charges ou simple question : notre équipe vous répond rapidement.</p>
+    </div>
+  </section>
+
+  <section class="section" id="consultation" style="scroll-margin-top:60px">
+    <div class="wrap contact-grid">
+
+      <!-- Coordonnées : modifiables dans assets/js/main.js (objet SITE) -->
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="ct.info.eyebrow">Coordonnées</p>
+        <h2 style="font-size:clamp(1.5rem,2.4vw,2rem)" data-i18n="ct.info.title">Joignez-nous directement</h2>
+        <div class="contact-cards mt-2">
+          <a class="contact-card" data-site-href="phone" href="#">
+            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <span><small data-i18n="ct.phone">Téléphone</small><strong data-site="phone">+212</strong></span>
+          </a>
+          <a class="contact-card" data-site-href="whatsapp" href="#" target="_blank" rel="noopener">
+            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+            <span><small>WhatsApp</small><strong data-i18n="ct.wa">Écrivez-nous sur WhatsApp</strong></span>
+          </a>
+          <a class="contact-card" data-site-href="email" href="#">
+            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+            <span><small data-i18n="ct.email">E-mail</small><strong data-site="email">contact@</strong></span>
+          </a>
+          <div class="contact-card">
+            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <span><small data-i18n="ct.address">Siège social</small><p data-site="address">Adresse</p></span>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
+            <span><small data-i18n="ct.hours">Horaires</small><p data-i18n="footer.hours">Lun – Sam · 8h00 – 18h00</p></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire de consultation -->
+      <div class="form-card reveal reveal-d1">
+        <h2 data-i18n="ct.form.title">Envoyer une consultation</h2>
+        <p class="muted" data-i18n="ct.form.lead">Décrivez votre besoin : plus votre demande est précise, plus notre réponse sera rapide et adaptée.</p>
+
+        <form id="consultation-form" action="contact.php" method="post" enctype="multipart/form-data" novalidate>
+          <input type="hidden" name="langue" value="fr">
+          <div class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-nom"><span data-i18n="f.name">Nom et prénom</span> <span class="req">*</span></label>
+              <input id="f-nom" name="nom" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="f-societe"><span data-i18n="f.company">Société</span> <span class="req">*</span></label>
+              <input id="f-societe" name="societe" type="text" required autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="f-fonction" data-i18n="f.role">Fonction</label>
+              <input id="f-fonction" name="fonction" type="text" autocomplete="organization-title" data-i18n-ph="f.role.ph" placeholder="Responsable de chantier, acheteur…">
+            </div>
+            <div class="field">
+              <label for="f-tel"><span data-i18n="f.phone">Téléphone</span> <span class="req">*</span></label>
+              <input id="f-tel" name="telephone" type="tel" required autocomplete="tel" dir="ltr" placeholder="+212 …">
+            </div>
+            <div class="field full">
+              <label for="f-email"><span data-i18n="f.email">E-mail professionnel</span> <span class="req">*</span></label>
+              <input id="f-email" name="email" type="email" required autocomplete="email" dir="ltr">
+            </div>
+
+            <div class="field full">
+              <span class="label"><span data-i18n="f.works">Nature des travaux</span> <span class="req">*</span></span>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="travaux[]" value="ciel-ouvert"><span data-i18n="act.1.title">Mines à ciel ouvert & carrières</span></label>
+                <label class="chip"><input type="checkbox" name="travaux[]" value="souterrain"><span data-i18n="act.2.title">Exploitation souterraine</span></label>
+                <label class="chip"><input type="checkbox" name="travaux[]" value="sondages"><span data-i18n="act.3.title">Recherche minière & sondages</span></label>
+                <label class="chip"><input type="checkbox" name="travaux[]" value="pistes"><span data-i18n="act.4.title">Pistes d’accès</span></label>
+                <label class="chip"><input type="checkbox" name="travaux[]" value="materiel"><span data-i18n="f.works.fleet">Location d’engins</span></label>
+                <label class="chip"><input type="checkbox" name="travaux[]" value="autre"><span data-i18n="f.works.other">Autre</span></label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-lieu"><span data-i18n="f.site">Lieu du chantier</span> <span class="req">*</span></label>
+              <input id="f-lieu" name="lieu" type="text" required data-i18n-ph="f.site.ph" placeholder="Province, commune, nom du site…">
+            </div>
+            <div class="field">
+              <label for="f-delai"><span data-i18n="f.deadline">Délai souhaité</span> <span class="req">*</span></label>
+              <select id="f-delai" name="delai" required>
+                <option value="" data-i18n="f.choose">Choisir…</option>
+                <option value="urgent" data-i18n="f.d1">Urgent (moins de 2 semaines)</option>
+                <option value="1-mois" data-i18n="f.d2">Sous 1 mois</option>
+                <option value="1-3-mois" data-i18n="f.d3">1 à 3 mois</option>
+                <option value="plus-3-mois" data-i18n="f.d4">Plus de 3 mois</option>
+                <option value="a-definir" data-i18n="f.d5">À définir</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-quantite" data-i18n="f.qty">Quantités / volumes estimés</label>
+              <input id="f-quantite" name="quantites" type="text" data-i18n-ph="f.qty.ph" placeholder="ex. 50 000 m³, 3 km de piste…">
+            </div>
+            <div class="field">
+              <label for="f-duree" data-i18n="f.duration">Durée prévisionnelle</label>
+              <input id="f-duree" name="duree" type="text" data-i18n-ph="f.duration.ph" placeholder="ex. 6 mois">
+            </div>
+
+            <div class="field full">
+              <label for="f-message"><span data-i18n="f.message">Description du projet</span> <span class="req">*</span></label>
+              <textarea id="f-message" name="message" required data-i18n-ph="f.message.ph" placeholder="Contexte, contraintes du site, moyens souhaités, informations utiles…"></textarea>
+            </div>
+
+            <div class="field full">
+              <span class="label" data-i18n="f.files">Cahier des charges et pièces jointes</span>
+              <label class="dropzone">
+                <input type="file" name="fichiers[]" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.zip,.dwg">
+                <svg aria-hidden="true"><use href="#i-upload"/></svg>
+                <strong data-i18n="f.files.drop">Glissez vos fichiers ici ou cliquez pour choisir</strong>
+                <small data-i18n="f.files.hint">PDF, Word, Excel, images, DWG ou ZIP — 10 Mo maximum au total</small>
+              </label>
+              <ul class="file-list"></ul>
+            </div>
+
+            <div class="field full">
+              <label class="consent"><input type="checkbox" name="consentement" required><span data-i18n="f.consent">J’accepte que les informations saisies soient utilisées par SOMIMAM pour traiter ma demande, conformément à la loi 09-08 relative à la protection des données personnelles.</span></label>
+            </div>
+          </div>
+
+          <div class="mt-2">
+            <button class="btn" type="submit"><span data-i18n="f.submit">Envoyer ma consultation</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--sand2 section--tight">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow reveal" data-i18n="faq.eyebrow">Questions fréquentes</p>
+        <h2 class="reveal" data-i18n="ct.faq.title">Avant de nous écrire</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary data-i18n="faq.1.q">Quelles informations fournir pour obtenir une offre ?</summary><p data-i18n="faq.1.a">Le lieu du chantier, la nature des travaux, les quantités ou métrés estimés, le délai souhaité et, si possible, le cahier des charges, des plans ou des photos du site.</p></details>
+        <details><summary data-i18n="faq.6.q">Sous quel délai recevrai-je une réponse ?</summary><p data-i18n="faq.6.a">Nous accusons réception de chaque consultation et revenons vers vous dans les meilleurs délais, en général après une première analyse du dossier ou une visite du site.</p></details>
+        <details><summary data-i18n="faq.7.q">Mes documents restent-ils confidentiels ?</summary><p data-i18n="faq.7.a">Oui. Les cahiers des charges et documents transmis sont utilisés uniquement pour l’étude de votre demande.</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+<script src="assets/js/i18n.js?v=2"></script>
+<script src="assets/js/main.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.fleet.title">Moyens matériels — SOMIMAM</title>
+  <meta name="description" data-i18n-content="meta.fleet.desc" content="Parc d’engins mobilisable de SOMIMAM : pelles hydrauliques, camions et dumpers, chargeuses, niveleuses, bulldozers et équipements de forage.">
+  <meta name="theme-color" content="#15110e">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+</head>
+<body data-page="fleet">
+<a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+<header id="site-header"></header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="media" data-src="images/moyens-banniere.jpg" data-label="Bannière : alignement des engins"></div>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav.fleet">Moyens matériels</span></nav>
+      <p class="eyebrow" data-i18n="fl.hero.eyebrow">Moyens matériels</p>
+      <h1 data-i18n="fl.hero.title">Un parc d’engins réellement mobilisable</h1>
+      <p class="lead" data-i18n="fl.hero.lead">Consultez les principaux engins et équipements disponibles pour vos chantiers, avec les caractéristiques utiles pour préparer votre consultation.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div>
+          <p class="eyebrow reveal" data-i18n="fl.list.eyebrow">Notre parc</p>
+          <h2 class="reveal" data-i18n="fl.list.title">Engins et équipements</h2>
+        </div>
+      </div>
+      <div class="filters reveal" data-filter-group="#fleet-grid" role="group">
+        <button type="button" data-filter="all" aria-pressed="true" data-i18n="fl.f.all">Tout le parc</button>
+        <button type="button" data-filter="excavators" aria-pressed="false" data-i18n="fl.cat.excavators">Pelles hydrauliques</button>
+        <button type="button" data-filter="trucks" aria-pressed="false" data-i18n="fl.cat.trucks">Camions & dumpers</button>
+        <button type="button" data-filter="loaders" aria-pressed="false" data-i18n="fl.cat.loaders">Chargeuses</button>
+        <button type="button" data-filter="earth" aria-pressed="false" data-i18n="fl.cat.earth">Terrassement</button>
+        <button type="button" data-filter="drilling" aria-pressed="false" data-i18n="fl.cat.drilling">Forage</button>
+        <button type="button" data-filter="support" aria-pressed="false" data-i18n="fl.cat.support">Logistique</button>
+      </div>
+
+      <!-- À ADAPTER : modèles, capacités et quantités réels de votre parc -->
+      <div class="fleet" id="fleet-grid">
+        <article class="machine reveal" data-cat="excavators">
+          <div class="media media--light" data-src="images/engin-pelle.jpg" data-label="Photo : pelle hydraulique sur chenilles"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.excavators">Pelles hydrauliques</span>
+            <h3 data-i18n="fl.m1.t">Pelle hydraulique sur chenilles</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.class">Classe</dt><dd>30 – 50 t</dd></div>
+              <div><dt data-i18n="sp.bucket">Godet</dt><dd>2 – 3 m³</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m1.u">Extraction, chargement</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal reveal-d1" data-cat="excavators">
+          <div class="media media--light" data-src="images/engin-brh.jpg" data-label="Photo : pelle avec brise-roche"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.excavators">Pelles hydrauliques</span>
+            <h3 data-i18n="fl.m2.t">Pelle équipée d’un brise-roche</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.class">Classe</dt><dd>20 – 35 t</dd></div>
+              <div><dt data-i18n="sp.tool">Outil</dt><dd data-i18n="fl.m2.tool">BRH</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m2.u">Roche dure, réduction de blocs</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal reveal-d2" data-cat="trucks">
+          <div class="media media--light" data-src="images/engin-camion.jpg" data-label="Photo : camion benne 6×4"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.trucks">Camions & dumpers</span>
+            <h3 data-i18n="fl.m3.t">Camion benne 6×4 / 8×4</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.payload">Charge utile</dt><dd>25 – 35 t</dd></div>
+              <div><dt data-i18n="sp.volume">Volume benne</dt><dd>16 – 22 m³</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m3.u">Transport minerai et stériles</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal" data-cat="trucks">
+          <div class="media media--light" data-src="images/engin-dumper.jpg" data-label="Photo : dumper articulé"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.trucks">Camions & dumpers</span>
+            <h3 data-i18n="fl.m4.t">Dumper articulé</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.payload">Charge utile</dt><dd>25 – 40 t</dd></div>
+              <div><dt data-i18n="sp.drive">Transmission</dt><dd>6×6</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m4.u">Pistes en pente, terrains difficiles</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal reveal-d1" data-cat="loaders">
+          <div class="media media--light" data-src="images/engin-chargeuse.jpg" data-label="Photo : chargeuse sur pneus"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.loaders">Chargeuses</span>
+            <h3 data-i18n="fl.m5.t">Chargeuse sur pneus</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.bucket">Godet</dt><dd>3 – 5 m³</dd></div>
+              <div><dt data-i18n="sp.power">Puissance</dt><dd>200 – 300 ch</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m5.u">Chargement, reprise de stocks</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal reveal-d2" data-cat="earth">
+          <div class="media media--light" data-src="images/engin-bulldozer.jpg" data-label="Photo : bulldozer"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.earth">Terrassement</span>
+            <h3 data-i18n="fl.m6.t">Bulldozer</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.class">Classe</dt><dd>D6 – D8</dd></div>
+              <div><dt data-i18n="sp.tool">Outil</dt><dd data-i18n="fl.m6.tool">Lame + ripper</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m6.u">Décapage, poussage, ripage</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal" data-cat="earth">
+          <div class="media media--light" data-src="images/engin-niveleuse.jpg" data-label="Photo : niveleuse"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.earth">Terrassement</span>
+            <h3 data-i18n="fl.m7.t">Niveleuse & compacteur</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.blade">Lame</dt><dd>3,7 – 4,3 m</dd></div>
+              <div><dt data-i18n="sp.compactor">Compacteur</dt><dd>10 – 16 t</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m7.u">Création et entretien de pistes</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal reveal-d1" data-cat="drilling">
+          <div class="media media--light" data-src="images/engin-forage.jpg" data-label="Photo : foreuse / sondeuse"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.drilling">Forage</span>
+            <h3 data-i18n="fl.m8.t">Foreuse / sondeuse</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.method">Technique</dt><dd data-i18n="fl.m8.method">Carotté / destructif</dd></div>
+              <div><dt data-i18n="sp.depth">Profondeur</dt><dd data-i18n="lbl.tbc">À compléter</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m8.u">Sondages, forage de tir</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+        <article class="machine reveal reveal-d2" data-cat="support">
+          <div class="media media--light" data-src="images/engin-citerne.jpg" data-label="Photo : citerne / compresseur"></div>
+          <div class="machine__body">
+            <span class="machine__type" data-i18n="fl.cat.support">Logistique</span>
+            <h3 data-i18n="fl.m9.t">Citernes, compresseurs & groupes</h3>
+            <dl class="specs">
+              <div><dt data-i18n="sp.water">Citerne à eau</dt><dd>10 – 20 m³</dd></div>
+              <div><dt data-i18n="sp.fuel">Carburant</dt><dd data-i18n="fl.m9.fuel">Ravitaillement sur site</dd></div>
+              <div><dt data-i18n="sp.use">Usage</dt><dd data-i18n="fl.m9.u">Arrosage, énergie, air comprimé</dd></div>
+            </dl>
+            <span class="qty">× <span data-i18n="lbl.tbc">À compléter</span></span>
+          </div>
+        </article>
+      </div>
+      <p class="note mt-2" data-i18n="fl.note">Les caractéristiques indiquées sont données à titre indicatif. La liste détaillée du matériel disponible est communiquée sur demande avec chaque offre.</p>
+    </div>
+  </section>
+
+  <!-- ============ TABLEAU RÉCAPITULATIF ============ -->
+  <section class="section section--sand2">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal" data-i18n="fl.table.eyebrow">Récapitulatif</p>
+        <h2 class="reveal" data-i18n="fl.table.title">Parc mobilisable en un coup d’œil</h2>
+      </div>
+      <!-- À ADAPTER : complétez avec vos marques, modèles et quantités -->
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th data-i18n="tb.type">Type d’engin</th><th data-i18n="tb.model">Marque / modèle</th><th data-i18n="tb.cap">Capacité</th><th data-i18n="tb.qty">Quantité</th><th data-i18n="tb.status">Disponibilité</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="fl.m1.t">Pelle hydraulique sur chenilles</td><td>—</td><td>30 – 50 t</td><td>—</td><td data-i18n="tb.avail">Disponible</td></tr>
+            <tr><td data-i18n="fl.m2.t">Pelle équipée d’un brise-roche</td><td>—</td><td>20 – 35 t</td><td>—</td><td data-i18n="tb.avail">Disponible</td></tr>
+            <tr><td data-i18n="fl.m3.t">Camion benne 6×4 / 8×4</td><td>—</td><td>25 – 35 t</td><td>—</td><td data-i18n="tb.avail">Disponible</td></tr>
+            <tr><td data-i18n="fl.m4.t">Dumper articulé</td><td>—</td><td>25 – 40 t</td><td>—</td><td data-i18n="tb.onReq">Sur demande</td></tr>
+            <tr><td data-i18n="fl.m5.t">Chargeuse sur pneus</td><td>—</td><td>3 – 5 m³</td><td>—</td><td data-i18n="tb.avail">Disponible</td></tr>
+            <tr><td data-i18n="fl.m6.t">Bulldozer</td><td>—</td><td>D6 – D8</td><td>—</td><td data-i18n="tb.avail">Disponible</td></tr>
+            <tr><td data-i18n="fl.m7.t">Niveleuse & compacteur</td><td>—</td><td>—</td><td>—</td><td data-i18n="tb.avail">Disponible</td></tr>
+            <tr><td data-i18n="fl.m8.t">Foreuse / sondeuse</td><td>—</td><td>—</td><td>—</td><td data-i18n="tb.onReq">Sur demande</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MAINTENANCE ============ -->
+  <section class="section section--dark">
+    <div class="topo"></div>
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="fl.maint.eyebrow">Maintenance</p>
+        <h2 data-i18n="fl.maint.title">Un matériel entretenu, des chantiers qui ne s’arrêtent pas</h2>
+        <p class="lead" data-i18n="fl.maint.p">La disponibilité des engins conditionne la production. Notre équipe de maintenance assure l’entretien préventif et les réparations, sur site ou en atelier.</p>
+        <ul class="checklist">
+          <li data-i18n="fl.maint.c1">Entretien préventif selon les heures de fonctionnement</li>
+          <li data-i18n="fl.maint.c2">Mécaniciens et stock de pièces d’usure sur chantier</li>
+          <li data-i18n="fl.maint.c3">Contrôles quotidiens avant prise de poste</li>
+          <li data-i18n="fl.maint.c4">Ravitaillement en carburant et lubrifiants sur site</li>
+        </ul>
+      </div>
+      <div class="media ratio-4x3 reveal reveal-d1" data-src="images/maintenance.jpg" data-label="Photo : atelier / mécanicien sur engin"></div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIE ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal" data-i18n="gal.eyebrow">Galerie</p>
+        <h2 class="reveal" data-i18n="gal.fleet">Nos engins sur le terrain</h2>
+      </div>
+      <div class="gallery reveal">
+        <div class="media media--light g-wide g-tall" data-src="images/galerie-engins-1.jpg" data-label="Photo galerie 1"></div>
+        <div class="media media--light" data-src="images/galerie-engins-2.jpg" data-label="Photo galerie 2"></div>
+        <div class="media media--light" data-src="images/galerie-engins-3.jpg" data-label="Photo galerie 3"></div>
+        <div class="media media--light g-wide" data-video="videos/presentation.mp4" data-src="images/galerie-engins-4.jpg" data-autoplay data-label="Vidéo courte : engins en action"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div class="topo"></div>
+        <div>
+          <h2 data-i18n="fl.cta.title">Besoin d’engins pour votre chantier ?</h2>
+          <p data-i18n="fl.cta.text">Indiquez-nous le type de matériel, la durée et le lieu d’intervention : nous vérifions la disponibilité et vous adressons une proposition.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--white" href="contact.html#consultation"><span data-i18n="cta.consult">Envoyer une consultation</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+<script src="assets/js/i18n.js?v=2"></script>
+<script src="assets/js/main.js?v=3"></script>
+</body>
+</html>

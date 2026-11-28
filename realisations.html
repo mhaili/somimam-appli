@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fr" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.proj.title">Nos réalisations — SOMIMAM</title>
+  <meta name="description" data-i18n-content="meta.proj.desc" content="Références de chantiers SOMIMAM : mines à ciel ouvert, carrières, travaux souterrains, sondages et pistes d’accès au Maroc.">
+  <meta name="theme-color" content="#15110e">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+</head>
+<body data-page="projects">
+<a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+<header id="site-header"></header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="media" data-src="images/chantier-draa-tafilalet.jpg" data-label="Bannière : chantier de référence"></div>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="index.html" data-i18n="nav.home">Accueil</a><span aria-hidden="true">/</span><span data-i18n="nav.projects">Réalisations</span></nav>
+      <p class="eyebrow" data-i18n="pr.hero.eyebrow">Nos réalisations</p>
+      <h1 data-i18n="pr.hero.title">Nos chantiers parlent pour nous</h1>
+      <p class="lead" data-i18n="pr.hero.lead">Secteur, nature des travaux, période et quantités : retrouvez une sélection de chantiers réalisés par SOMIMAM.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="filters reveal" data-filter-group="#projects-grid" role="group">
+        <button type="button" data-filter="all" aria-pressed="true" data-i18n="pr.f.all">Tous les chantiers</button>
+        <button type="button" data-filter="open" aria-pressed="false" data-i18n="act.1.title">Mines à ciel ouvert & carrières</button>
+        <button type="button" data-filter="under" aria-pressed="false" data-i18n="act.2.title">Exploitation souterraine</button>
+        <button type="button" data-filter="drill" aria-pressed="false" data-i18n="act.3.title">Recherche minière & sondages</button>
+        <button type="button" data-filter="road" aria-pressed="false" data-i18n="act.4.title">Pistes d’accès</button>
+      </div>
+
+      <!-- À ADAPTER : chaque carte = une référence (secteur, année, travaux, quantités, client si autorisé) -->
+      <div class="projects" id="projects-grid">
+        <article class="project reveal" data-cat="open">
+          <div class="media" data-src="images/chantier-draa-tafilalet.jpg" data-label="Photo : référence 1"></div>
+          <div class="project__body">
+            <span class="project__cat" data-i18n="act.1.title">Mines à ciel ouvert & carrières</span>
+            <h3 data-i18n="proj.1.t">Décapage et extraction sur mine à ciel ouvert</h3>
+            <p class="project__desc" data-i18n="proj.1.d">Ouverture de fosses, chargement et transport du minerai, mise en verse des stériles.</p>
+            <ul class="project__meta">
+              <li><span data-i18n="lbl.sector">Secteur</span><b>Drâa-Tafilalet</b></li>
+              <li><span data-i18n="lbl.period">Période</span><b>20XX</b></li>
+              <li><span data-i18n="lbl.qty">Quantités</span><b>XX 000 m³</b></li>
+            </ul>
+          </div>
+        </article>
+        <article class="project reveal reveal-d1" data-cat="road">
+          <div class="media" data-src="images/reference-2.jpg" data-label="Photo : référence 2"></div>
+          <div class="project__body">
+            <span class="project__cat" data-i18n="act.4.title">Pistes d’accès</span>
+            <h3 data-i18n="proj.2.t">Création de pistes minières et plateformes</h3>
+            <p class="project__desc" data-i18n="proj.2.d">Terrassement, nivellement et aménagement d’accès pour engins lourds.</p>
+            <ul class="project__meta">
+              <li><span data-i18n="lbl.sector">Secteur</span><b data-i18n="lbl.tbc">À compléter</b></li>
+              <li><span data-i18n="lbl.period">Période</span><b>20XX</b></li>
+              <li><span data-i18n="lbl.length">Linéaire</span><b>XX km</b></li>
+            </ul>
+          </div>
+        </article>
+        <article class="project reveal reveal-d2" data-cat="drill">
+          <div class="media" data-src="images/reference-3.jpg" data-label="Photo : référence 3"></div>
+          <div class="project__body">
+            <span class="project__cat" data-i18n="act.3.title">Recherche minière & sondages</span>
+            <h3 data-i18n="proj.3.t">Campagne de sondages de reconnaissance</h3>
+            <p class="project__desc" data-i18n="proj.3.d">Préparation des accès et des plateformes, réalisation des sondages et remise en état.</p>
+            <ul class="project__meta">
+              <li><span data-i18n="lbl.sector">Secteur</span><b data-i18n="lbl.tbc">À compléter</b></li>
+              <li><span data-i18n="lbl.period">Période</span><b>20XX</b></li>
+              <li><span data-i18n="lbl.meters">Métrage</span><b>X XXX m</b></li>
+            </ul>
+          </div>
+        </article>
+        <article class="project reveal" data-cat="under">
+          <div class="media" data-src="images/reference-4.jpg" data-label="Photo : référence 4"></div>
+          <div class="project__body">
+            <span class="project__cat" data-i18n="act.2.title">Exploitation souterraine</span>
+            <h3 data-i18n="proj.4.t">Développement de galeries d’accès</h3>
+            <p class="project__desc" data-i18n="proj.4.d">Creusement de galeries et de traçages, soutènement et marinage.</p>
+            <ul class="project__meta">
+              <li><span data-i18n="lbl.sector">Secteur</span><b data-i18n="lbl.tbc">À compléter</b></li>
+              <li><span data-i18n="lbl.period">Période</span><b>20XX</b></li>
+              <li><span data-i18n="lbl.meters">Métrage</span><b>XXX m</b></li>
+            </ul>
+          </div>
+        </article>
+        <article class="project reveal reveal-d1" data-cat="open">
+          <div class="media" data-src="images/reference-5.jpg" data-label="Photo : référence 5"></div>
+          <div class="project__body">
+            <span class="project__cat" data-i18n="act.1.title">Mines à ciel ouvert & carrières</span>
+            <h3 data-i18n="proj.5.t">Exploitation de carrière de granulats</h3>
+            <p class="project__desc" data-i18n="proj.5.d">Découverture, extraction et alimentation de l’installation de concassage.</p>
+            <ul class="project__meta">
+              <li><span data-i18n="lbl.sector">Secteur</span><b data-i18n="lbl.tbc">À compléter</b></li>
+              <li><span data-i18n="lbl.period">Période</span><b>20XX</b></li>
+              <li><span data-i18n="lbl.qty">Quantités</span><b>XX 000 t</b></li>
+            </ul>
+          </div>
+        </article>
+        <article class="project reveal reveal-d2" data-cat="road open">
+          <div class="media" data-src="images/reference-6.jpg" data-label="Photo : référence 6"></div>
+          <div class="project__body">
+            <span class="project__cat" data-i18n="act.4.title">Pistes d’accès</span>
+            <h3 data-i18n="proj.6.t">Entretien des pistes de roulage d’une mine</h3>
+            <p class="project__desc" data-i18n="proj.6.d">Reprofilage, rechargement, arrosage et gestion des écoulements.</p>
+            <ul class="project__meta">
+              <li><span data-i18n="lbl.sector">Secteur</span><b data-i18n="lbl.tbc">À compléter</b></li>
+              <li><span data-i18n="lbl.period">Période</span><b>20XX</b></li>
+              <li><span data-i18n="lbl.length">Linéaire</span><b>XX km</b></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FICHES DÉTAILLÉES ============ -->
+  <section class="section section--sand2">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal" data-i18n="pr.case.eyebrow">Fiches de chantier</p>
+        <h2 class="reveal" data-i18n="pr.case.title">Zoom sur des références représentatives</h2>
+      </div>
+
+      <article class="case reveal" id="fiche-1">
+        <div class="case__gallery">
+          <div class="media" data-src="images/chantier-draa-tafilalet.jpg" data-label="Photo principale du chantier"></div>
+          <div class="media" data-src="images/fiche1-2.jpg" data-label="Photo 2"></div>
+          <div class="media" data-video="videos/accueil-hero.mp4" data-src="images/fiche1-3.jpg" data-autoplay data-label="Photo ou vidéo 3"></div>
+        </div>
+        <div>
+          <span class="project__cat" data-i18n="act.1.title">Mines à ciel ouvert & carrières</span>
+          <h3 style="font-size:1.7rem" data-i18n="case.1.t">Exploitation à ciel ouvert — Drâa-Tafilalet</h3>
+          <p class="muted" data-i18n="case.1.p">Mobilisation d’un atelier complet de pelles, camions et engins de terrassement pour le décapage, l’extraction et le transport du minerai, ainsi que la création des pistes de desserte de la fosse.</p>
+          <dl class="case__facts">
+            <div><dt data-i18n="lbl.sector">Secteur</dt><dd>Drâa-Tafilalet</dd></div>
+            <div><dt data-i18n="lbl.period">Période</dt><dd>20XX – 20XX</dd></div>
+            <div><dt data-i18n="lbl.client">Client</dt><dd data-i18n="lbl.confidential">Confidentiel</dd></div>
+            <div><dt data-i18n="lbl.qty">Quantités</dt><dd>XX 000 m³</dd></div>
+          </dl>
+          <ul class="tags">
+            <li data-i18n="mq.1">Décapage</li><li data-i18n="mq.2">Extraction</li><li data-i18n="mq.4">Transport du minerai</li><li data-i18n="mq.9">Pistes minières</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case reveal" id="fiche-2">
+        <div class="case__gallery">
+          <div class="media" data-src="images/fiche2-1.jpg" data-label="Photo principale du chantier"></div>
+          <div class="media" data-src="images/fiche2-2.jpg" data-label="Photo 2"></div>
+          <div class="media" data-src="images/fiche2-3.jpg" data-label="Photo 3"></div>
+        </div>
+        <div>
+          <span class="project__cat" data-i18n="act.3.title">Recherche minière & sondages</span>
+          <h3 style="font-size:1.7rem" data-i18n="case.2.t">Campagne de recherche minière</h3>
+          <p class="muted" data-i18n="case.2.p">Ouverture des accès, préparation des plateformes, réalisation des sondages et remise en état des emplacements en appui de l’équipe géologique du client.</p>
+          <dl class="case__facts">
+            <div><dt data-i18n="lbl.sector">Secteur</dt><dd data-i18n="lbl.tbc">À compléter</dd></div>
+            <div><dt data-i18n="lbl.period">Période</dt><dd>20XX</dd></div>
+            <div><dt data-i18n="lbl.client">Client</dt><dd data-i18n="lbl.confidential">Confidentiel</dd></div>
+            <div><dt data-i18n="lbl.meters">Métrage</dt><dd>X XXX m</dd></div>
+          </dl>
+          <ul class="tags">
+            <li data-i18n="mq.7">Sondages</li><li data-i18n="mq.8">Plateformes de forage</li><li data-i18n="mq.10">Terrassement</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div class="topo"></div>
+        <div>
+          <h2 data-i18n="pr.cta.title">Votre chantier sera notre prochaine référence</h2>
+          <p data-i18n="cta.block.text">Envoyez-nous votre consultation ou votre cahier des charges : nous revenons vers vous avec une proposition adaptée à votre chantier.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--white" href="contact.html#consultation"><span data-i18n="cta.consult">Envoyer une consultation</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+<script src="assets/js/i18n.js?v=2"></script>
+<script src="assets/js/main.js?v=3"></script>
+</body>
+</html>
