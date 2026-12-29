@@ -306,7 +306,7 @@ function initMedia() {
         btn.animate([{ transform: "translate(-50%,-50%) scale(1)" }, { transform: "translate(-50%,-50%) scale(.9)" }, { transform: "translate(-50%,-50%) scale(1)" }], { duration: 300 });
         return;
       }
-      v.muted = false; v.controls = true; v.loop = false;
+      v.controls = true; v.loop = false;
       v.play(); wrap.classList.add("is-playing");
     });
   });
