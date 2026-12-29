@@ -8,16 +8,16 @@
 const SITE = {
   name: "SOMIMAM",
   legal: "SOMIMAM SARL AU",
-  phone: "+212 6 00 00 00 00",          // ← votre numéro affiché
-  phoneLink: "+212600000000",           // ← même numéro, sans espaces
-  phone2: "+212 5 00 00 00 00",         // ← fixe / bureau (laisser "" pour masquer)
-  whatsapp: "212600000000",             // ← numéro WhatsApp, format international sans "+"
-  email: "contact@somimam.ma",          // ← e-mail qui reçoit les consultations
-  address: "Adresse du siège social, Ville, Maroc", // ← adresse du siège
+  phone: "+212 687 15 93 01",
+  phoneLink: "+212687159301",
+  phone2: "",
+  whatsapp: "212687159301",
+  email: "somimam2018@gmail.ma",
+  address: "Opération El Houda, Appart 16, GH3 Echaraf, Marrakech, Maroc",
   hours: "Lun – Sam · 8h00 – 18h00",
-  linkedin: "#",                        // ← liens réseaux sociaux ("" pour masquer)
-  facebook: "#",
-  instagram: "#",
+  linkedin: "",
+  facebook: "",
+  instagram: "",
   year: new Date().getFullYear(),
 };
 
@@ -129,8 +129,7 @@ function renderFooter() {
     <div class="footer-top">
       <div>
         <a class="brand brand--footer" href="index.html"><img src="assets/img/logo-complet-clair.png" alt="SOMIMAM" width="480" height="439"></a>
-        <p data-i18n="footer.about">Exploitation minière à ciel ouvert et souterraine, travaux en carrière, recherche minière, sondages et pistes d’accès partout au Maroc.</p>
-        <div class="socials">${social}</div>
+        <p data-i18n="footer.about">Exploitation minière à ciel ouvert et souterraine, travaux en carrière, recherche minière, sondages, pistes d’accès et inventaire des ressources et réserves partout au Maroc.</p>
       </div>
       <div>
         <h4 data-i18n="footer.nav">Navigation</h4>
@@ -143,6 +142,7 @@ function renderFooter() {
           <li><a href="activites.html#souterrain" data-i18n="act.2.title">Exploitation souterraine</a></li>
           <li><a href="activites.html#recherche" data-i18n="act.3.title">Recherche minière & sondages</a></li>
           <li><a href="activites.html#pistes" data-i18n="act.4.title">Pistes d’accès</a></li>
+          <li><a href="activites.html#inventaire" data-i18n="act.5.title">Inventaire des ressources et réserves</a></li>
         </ul>
       </div>
       <div>
@@ -282,7 +282,7 @@ function initMedia() {
     if (vid) {
       const v = document.createElement("video");
       v.className = "media__video";
-      v.muted = true; v.playsInline = true; v.preload = "metadata";
+      v.muted = true; v.playsInline = true; v.preload = box.dataset.autoplay !== undefined ? "auto" : "metadata";
       v.setAttribute("playsinline", "");
       if (box.dataset.autoplay !== undefined) { v.autoplay = true; v.loop = true; }
       if (src) v.poster = src;
